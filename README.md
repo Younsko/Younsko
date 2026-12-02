@@ -1,6 +1,6 @@
-### Hi, I'm Younes Belarbi | Applied Agentic AI & IT Operations
+### Applied Agentic AI & IT Operations
 
-I build governed, production-minded automation for enterprise IT and operational workflows, combining **Python**, **MCP**, **n8n**, **PowerShell**, and **human-in-the-loop controls**.
+Building governed, production-minded automation for enterprise IT and operational workflows, combining **Python**, **MCP**, **n8n**, **PowerShell**, and **human-in-the-loop controls**.
 
 #### Selected Operational Impact
 - **ITSM Triage Acceleration (Major Enterprise Account):** Built a local `Python + SQLite FTS5 + BM25` diagnostic engine indexing **360+ runbooks** with one-click ServiceNow prefilling, reducing incident qualification from **7 to 15 min down to ~3 min** across 150+ enterprise apps and 16,000+ users.
@@ -11,4 +11,4 @@ I build governed, production-minded automation for enterprise IT and operational
 - **[supportops-lab](https://github.com/Younsko/supportops-lab)**: Reproducible Windows/AD/GLPI engineering lab with idempotent PowerShell scripts (`Pester` tests) and Python CSV/JSON audits for orphaned accounts and license discrepancies.
 
 #### Core Stack
-`Python` · `MCP` · `Claude Code` · `Codex` · `n8n` · `PowerShell` · `TypeScript / React` · `REST APIs` · `SQLite FTS5` · `Docker` · `ServiceNow` · `Jira` · `M365 / Entra ID`
+`Python` · `MCP` · `Antigravity` · `Claude Code` · `Codex` · `n8n` · `PowerShell` · `TypeScript / React` · `REST APIs` · `SQLite FTS5` · `Docker` · `ServiceNow` · `Jira` · `M365 / Entra ID`
