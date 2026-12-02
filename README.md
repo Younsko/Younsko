@@ -1,28 +1,14 @@
-# Younes Belarbi
+### Hi, I'm Younes Belarbi | Applied Agentic AI & IT Operations
 
-Technicien support IT titulaire d'un BTS Systèmes Numériques — Informatique & Réseaux. Je développe aussi des outils personnels pour automatiser des tâches, structurer des données et rendre l'information plus simple à utiliser.
+I build governed, production-minded automation for enterprise IT and operational workflows, combining **Python**, **MCP**, **n8n**, **PowerShell**, and **human-in-the-loop controls**.
 
-Basé à Lyon, je suis également disponible à Paris et en Île-de-France.
+#### Selected Operational Impact
+- **ITSM Triage Acceleration (Major Enterprise Account):** Built a local `Python + SQLite FTS5 + BM25` diagnostic engine indexing **360+ runbooks** with one-click ServiceNow prefilling, reducing incident qualification from **7 to 15 min down to ~3 min** across 150+ enterprise apps and 16,000+ users.
+- **Distributed Delivery Automation (UK Software Studio, NDA):** Automated cross-timezone workflows (`n8n`, webhooks, structured prompts, Obsidian SOPs) for **20+ contributors** across EMEA, North America, and APAC, cutting delivery cycles from **2 weeks down to 3 to 5 days**.
 
-## Ce que j'aime construire
+#### Featured Repositories
+- **[support-workflow-studio](https://github.com/Younsko/support-workflow-studio)**: Governed agentic support workflow connecting Jira and ServiceNow REST APIs (read-only), deterministic quality gate, 24 unit tests, and explicit human approval before publication.
+- **[supportops-lab](https://github.com/Younsko/supportops-lab)**: Reproducible Windows/AD/GLPI engineering lab with idempotent PowerShell scripts (`Pester` tests) and Python CSV/JSON audits for orphaned accounts and license discrepancies.
 
-- Des outils pratiques qui répondent à un besoin concret.
-- Des interfaces lisibles pour rechercher, filtrer et suivre des informations.
-- Des intégrations API et des automatisations fiables.
-- Des projets documentés, sécurisés et simples à reprendre.
-
-## Projets mis en avant
-
-### [ArchiTracker](https://github.com/Younsko/architracker-dofus)
-
-Application web de suivi collaboratif avec authentification Supabase, politiques RLS, données structurées, génération automatique de pages et déploiement Netlify.
-
-### [DofusJob](https://github.com/Younsko/DofusJob)
-
-Planificateur d'itinéraires utilisant un graphe de trajets et une cartographie Leaflet. Le calcul de parcours est couvert par des tests automatisés avec Vitest.
-
-## Environnement technique
-
-`Windows 10/11` · `Microsoft 365` · `GLPI / ticketing` · `TCP/IP` · `DHCP` · `DNS` · `Git / GitHub` · `JavaScript` · `TypeScript` · `API REST` · `Supabase` · `Netlify`
-
-Je m'intéresse particulièrement au support utilisateurs, à l'automatisation et aux outils qui améliorent le quotidien d'une équipe.
+#### Core Stack
+`Python` · `MCP` · `Claude Code` · `Codex` · `n8n` · `PowerShell` · `TypeScript / React` · `REST APIs` · `SQLite FTS5` · `Docker` · `ServiceNow` · `Jira` · `M365 / Entra ID`
