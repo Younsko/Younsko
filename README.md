@@ -1,44 +1,106 @@
+<div align="center">
+
 # Younes Belarbi
 
-**Applied Agentic AI · IT Operations & Automation · Product Engineering**
+**Applied Agentic AI · Forward-Deployed Systems · Enterprise IT Operations**
 
-I build **governed, production-minded AI systems and operational tooling** that sit cleanly inside real workflows—combining **Python**, **MCP**, **n8n**, **PowerShell**, **TypeScript/React**, and **SQLite** with strict human-in-the-loop controls.
+Building governed, production-minded automation that sits cleanly inside real operational workflows, combining **Python**, **MCP**, **n8n**, **PowerShell**, and **human-in-the-loop controls**.
 
-My focus is simple: use AI where it genuinely saves time (triage, synthesis, adaptation, structured extraction) while keeping deterministic code, clear data provenance, and human approval in charge of every critical decision.
+<p>
+  <a href="https://younsport.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-younsport.netlify.app-1E293B?style=flat-square&logo=netlify&logoColor=white"></a>
+  <a href="#featured-systems"><img alt="Featured Systems" src="https://img.shields.io/badge/Focus-Governed_Agentic_AI-4F46E5?style=flat-square"></a>
+  <a href="#selected-operational-impact"><img alt="Operational Impact" src="https://img.shields.io/badge/ITSM_&_Ops-Production_Impact-059669?style=flat-square"></a>
+  <a href="#currently-deepening-fde--systems-track"><img alt="FDE Track" src="https://img.shields.io/badge/Track-Forward_Deployed_AI-D97706?style=flat-square"></a>
+</p>
 
----
-
-### Selected Operational Impact
-
-- **ITSM Triage Acceleration (Major Enterprise Account):** Built a local `Python + SQLite FTS5 + BM25` diagnostic engine indexing **360+ runbooks** with one-click ServiceNow prefilling, cutting incident qualification from **7–15 min down to ~3 min** across **150+ enterprise apps** and **16,000+ users**.
-- **Distributed Delivery Automation (UK Software Studio, NDA):** Automated cross-timezone engineering and support workflows (`n8n`, webhooks, structured prompts, Obsidian SOPs) for **20+ contributors** across EMEA, North America, and APAC, reducing delivery cycles from **2 weeks down to 3–5 days**.
-
----
-
-### Featured Public Projects
-
-| Project | Focus | Highlights |
-| :--- | :--- | :--- |
-| **[support-workflow-studio](https://github.com/Younsko/support-workflow-studio)** | Governed Agentic AI & ITSM | Connects Jira and ServiceNow REST APIs (read-only), deterministic quality gate, **24 unit tests**, and explicit human approval before publication. |
-| **[mijoté](https://github.com/Younsko/mijote)** ([Live Demo](https://younsko.github.io/mijote/)) | Local-First AI Product & UX | Interactive 3D-clay kitchen & recipe assistant (`React 19`, `TypeScript`, `SQLite`, `Open Food Facts` API, optional server-side `Gemini` OCR/recipes) with strict provenance tracking and zero silent overwrites. |
-| **[supportops-lab](https://github.com/Younsko/supportops-lab)** | IT Ops & Infrastructure Lab | Reproducible Windows / Active Directory / GLPI engineering lab with idempotent PowerShell scripts (`Pester` tests) and Python CSV/JSON audits for orphaned accounts and license discrepancies. |
-| **[Minarah-Companion](https://github.com/Younsko/Minarah-Companion)** | Local-First Web App (PWA) | Offline-capable `TypeScript` companion with structured local persistence and clean, calm UI. |
-| **[RUpload](https://github.com/Younsko/RUpload)** & **[DofusJob](https://github.com/Younsko/DofusJob)** | Open-Source Tooling & Algorithms | `TypeScript` bulk publishing CLI/tooling and `JavaScript` graph-based route planner with Leaflet & `Vitest` test suite. |
+</div>
 
 ---
 
-### How I Build with AI in Production
+## Selected Operational Impact
 
-- **Deterministic core first:** Business rules, unit conversions, permissions, and state transitions live in tested code—not inside fragile prompts.
-- **Human-in-the-loop by default:** OCR imports, ticket drafts, and catalog matches always go through an explicit validation step before mutating state.
-- **Verified vs. estimated data:** Never invent brands, allergens, prices, or confidence—surface uncertainty clearly and separate confirmed facts from AI suggestions.
-- **Zero secrets in the browser:** LLM and catalog integrations run behind a server proxy with graceful local fallbacks.
+| Initiative | Context | Architecture & Tooling | Measured Result |
+| :--- | :--- | :--- | :--- |
+| **ITSM Triage Acceleration** | Major Enterprise Account (`16,000+` users, `150+` apps) | Local `Python + SQLite FTS5 + BM25` diagnostic engine indexing `360+` runbooks with one-click ServiceNow prefilling | Incident qualification reduced from **7 to 15 min down to ~3 min** |
+| **Distributed Delivery Automation** | UK Software Studio (NDA, `20+` contributors across EMEA, NA, APAC) | Cross-timezone `n8n` workflows, webhooks, structured prompts, and Obsidian SOPs | Delivery cycles cut from **2 weeks down to 3 to 5 days** |
 
 ---
 
-### Core Stack
+## Featured Systems
 
-- **AI & Agentic Workflows:** `MCP` · `Antigravity` · `Claude Code` · `Codex` · `Gemini API` · `n8n` · `Structured Outputs`
-- **Backend, Ops & Scripting:** `Python` · `PowerShell (Pester)` · `Node.js` · `SQLite (FTS5 / WAL)` · `REST APIs` · `Docker`
-- **Enterprise Platforms:** `ServiceNow` · `Jira` · `M365 / Entra ID` · `Active Directory` · `GLPI`
-- **Frontend & Product:** `TypeScript` · `React` · `Vite` · `Tailwind CSS` · `Vitest` · `Playwright`
+### 1. [support-workflow-studio](https://github.com/Younsko/support-workflow-studio) · Governed Agentic ITSM & Support Runtime
+An open-source studio (`Python / FastAPI` + `React / TypeScript`) for designing, running, and auditing support automation workflows from ticket intake to human-approved publication.
+
+- **Bounded Visual Canvas & Versioning:** Configurable nodes, immutable workflow version binding, local idempotency keys, and persisted stage timing.
+- **Multi-Lane Support Orchestration:** N1 to N3+ triage, specialist investigation lanes, an architect/critic revision loop with a deterministic quality gate (`score >= 9/10`), and independent verification backed by evidence.
+- **Pluggable Models & Knowledge:** Works in deterministic offline Demo mode, local `Ollama`, or `OpenAI / Anthropic` compatible APIs; connects read-only Jira/ServiceNow REST APIs and scope-limited Confluence/local runbooks with explicit consent.
+- **Enterprise Governance:** Workspace-scoped `SQLite` / `PostgreSQL` persistence, `HMAC`-pseudonymous approval audit logs, Docker Compose self-hosted setup, and strict separation between draft generation and external Jira publication.
+
+### 2. [supportops-lab](https://github.com/Younsko/supportops-lab) · Reproducible Windows, AD & GLPI Engineering Lab
+Hands-on IT Operations engineering lab built for reliable N1/N2 infrastructure automation.
+
+- **Idempotent PowerShell Automation:** Tested with `Pester` to standardize recurring Windows and Active Directory operations without side effects.
+- **Automated Audits:** `Python` CSV/JSON audit pipelines detecting orphaned accounts and SaaS license discrepancies before they turn into security or FinOps issues.
+
+---
+
+## Architecture & AI Governance Principles
+
+```mermaid
+flowchart LR
+    T[Incoming Ticket] --> D[Deterministic Triage & Rules]
+    D --> K[Permission-Aware Knowledge Search]
+    K --> A[Agentic Draft + Evidence]
+    A --> V{Quality Gate & Independent Check}
+    V -- Revise --> A
+    V -- Pass --> H[Human Approval]
+    H --> P[Explicit Write to Jira / ServiceNow]
+```
+
+- **80% Deterministic, 20% Agentic:** Permissions, state transitions, routing rules, and data validation live in tested code rather than fragile prompts.
+- **Human-in-the-Loop on Every Write:** Drafts, ticket updates, and external publications require explicit human approval; uncertain write outcomes are never retried blindly.
+- **Evidence Over Guesswork:** Every AI proposal cites its source; missing context, low confidence, and operational limits are surfaced clearly.
+- **Zero Shadow IT:** Scoped tokens, server-side secret isolation, PII discipline, and measurable ROI/MTTR/FCR before scaling.
+
+---
+
+## Currently Deepening (FDE & Systems Track)
+
+| Pillar | Building & Practicing |
+| :--- | :--- |
+| **Durable Execution & Cloud** | Async `Python` (`FastAPI` + `Pydantic`), `Temporal` workflows (retries, idempotence), `PostgreSQL + pgvector`, `Docker`, CI/CD (`GitHub Actions`), `Azure` |
+| **Raw Agentic Engineering** | Custom agent loops without magic abstractions, `LangGraph`, `Permission-Aware RAG (RBAC)`, custom `MCP` servers, streaming + HITL interfaces |
+| **Evals & Agentic Security** | Golden datasets, `Evaluation-Driven Development (EDD)` in CI, `OpenTelemetry` tracing, indirect prompt-injection defense, immutable audit logs |
+
+---
+
+## Core Stack
+
+<p>
+  <strong>Agentic AI & Orchestration</strong><br/>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-111827?style=flat-square">
+  <img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-4F46E5?style=flat-square">
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97706?style=flat-square">
+  <img alt="Codex" src="https://img.shields.io/badge/Codex-059669?style=flat-square">
+  <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white">
+</p>
+
+<p>
+  <strong>Backend, Data & Testing</strong><br/>
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+  <img alt="SQLite FTS5" src="https://img.shields.io/badge/SQLite_FTS5_&_BM25-003B57?style=flat-square&logo=sqlite&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-1E293B?style=flat-square">
+  <img alt="Pytest & Vitest" src="https://img.shields.io/badge/Pytest_&_Vitest-6E9F18?style=flat-square">
+</p>
+
+<p>
+  <strong>IT Operations & Enterprise</strong><br/>
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell_&_Pester-5391FE?style=flat-square">
+  <img alt="ServiceNow" src="https://img.shields.io/badge/ServiceNow-81B5A1?style=flat-square">
+  <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white">
+  <img alt="M365 / Entra ID" src="https://img.shields.io/badge/M365_&_Entra_ID-0078D4?style=flat-square">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img alt="TypeScript / React" src="https://img.shields.io/badge/TypeScript_&_React-3178C6?style=flat-square&logo=typescript&logoColor=white">
+</p>
