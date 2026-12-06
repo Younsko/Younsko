@@ -1,6 +1,6 @@
 <div align="center">
 
-# Younes Belarbi
+# Younes B.
 
 **Applied Agentic AI · Forward-Deployed Systems · Enterprise IT Operations**
 
