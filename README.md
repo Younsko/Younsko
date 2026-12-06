@@ -22,7 +22,7 @@ Building governed, production-minded automation that sits cleanly inside real op
 | Initiative | Context | Architecture & Tooling | Measured Result |
 | :--- | :--- | :--- | :--- |
 | **ITSM Triage Acceleration** | Major Enterprise Account (`16,000+` users, `150+` apps) | Local `Python + SQLite FTS5 + BM25` diagnostic engine indexing `360+` runbooks with one-click ServiceNow prefilling | Incident qualification reduced from **7 to 15 min down to ~3 min** |
-| **Distributed Delivery Automation** | UK Software Studio (NDA, `20+` contributors across EMEA, NA, APAC) | Cross-timezone `n8n` workflows, webhooks, structured prompts, and Obsidian SOPs | Delivery cycles cut from **2 weeks down to 3 to 5 days** |
+| **Distributed Delivery Automation** | UK Software Studio (NDA, `20+` contributors across EMEA, NA, APAC) | Cross-timezone `n8n` workflows, webhooks, structured prompts, and Obsidian SOPs | Delivery cycles cut from **2 months down to 3 to 5 days** (AI + lead dev) |
 
 ---
 
